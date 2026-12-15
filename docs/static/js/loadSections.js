@@ -2,8 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const pages = [
     'about.html',
     'leadership.html',
-    'howwework.html',
-    'speaker.html'
+    'howwework.html'
   ];
   const container = document.getElementById('content');
   Promise.all(
